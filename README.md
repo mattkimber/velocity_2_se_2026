@@ -1,7 +1,7 @@
 # Velocity 2 SE (2026)
 
 An early teenage attempt at a racing game as per
-https://raw.githubusercontent.com/mattkimber/velocity_2_se_1998 but
+https://github.com/mattkimber/velocity_2_se_1998 but
 this time mildly updated and extended with a 1:1 (ish) reimplementation in
 C.
 
