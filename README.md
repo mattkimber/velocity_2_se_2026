@@ -31,14 +31,18 @@ Whatever you run will require the support files from the `support_files`
 directory. It is assumed you are using some variant of DOS as your operating
 system. MS-DOS 6.x and FreeDOS have been tested.
 
-The QBASIC version is likely the easier to get running. You will need
-QuickBasic 4.5 or similar as it allocates more than 64KB of arrays in
-total, beyond what is allowable in QBASIC 1.x
+The QBASIC version in `qb45_version` is likely the easier to get running.
+You will need QuickBasic 4.5 or similar as it allocates more than 64KB of 
+arrays in total, beyond what is allowable in QBASIC 1.x
 
-For the C version, you will need OpenWatcom or a compatible compiler
-which uses the same headers, register definitions and interrupt/out
+For the C version in `c_version`, you will need OpenWatcom or a compatible
+compiler which uses the same headers, register definitions and interrupt/out
 functions. Providing everything is available on the PATH, running
 `BUILD.BAT` should produce an executable.
+
+A second video (https://youtu.be/P6hHLn0Q3A4) covered using CALL ABSOLUTE
+and SCREEN 13 to create a VGA version with a system memory back buffer.
+This can be found in the `qb45_call_absolute_version` directory.
 
 ## Other notes
 
